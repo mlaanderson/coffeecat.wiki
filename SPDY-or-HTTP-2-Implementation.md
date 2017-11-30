@@ -59,3 +59,4 @@ router.use(async (req, res, next) => {
 	next();
 });
 ````
+With these changes, all pages will be delivered with the style sheet and script in-lined.
