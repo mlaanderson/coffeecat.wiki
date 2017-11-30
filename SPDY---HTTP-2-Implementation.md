@@ -46,3 +46,16 @@ function streamFile(res, filename, contentType) {
     });
 }
 ````
+Create an inline route for all requests:
+````
+// this route adds the stylesheet and javascript to all requests
+router.use(async (req, res, next) => {
+	// if the protocol is http/2, the response will have a "push" method
+	if (res.push) {
+		await streamFile(res, 'style.css', 'text/css');
+		await streamFile(res, 'main.js', 'application/javascript');
+	}
+	// chain to the next handler
+	next();
+});
+````
