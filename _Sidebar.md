@@ -1,3 +1,10 @@
 [Home](https://github.com/mlaanderson/coffeecat/wiki)
 * [API](https://github.com/mlaanderson/coffeecat/wiki/API)
     * [Applet](https://github.com/mlaanderson/coffeecat/wiki/API_Applet)
+    * [Request](https://github.com/mlaanderson/coffeecat/wiki/API_Request)
+* [Examples](https://github.com/mlaanderson/coffeecat/wiki/Examples)
+    * [Configurations](https://github.com/mlaanderson/coffeecat/wiki/Examples_Configurations)
+    * [Applets](https://github.com/mlaanderson/coffeecat/wiki/Examples_Applets)
+    * [WebSockets](https://github.com/mlaanderson/coffeecat/wiki/Examples_WebSockets)
+    * [HTTP/2](https://github.com/mlaanderson/coffeecat/wiki/Examples_HTTP2)
+    
