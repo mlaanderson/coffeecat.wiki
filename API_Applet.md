@@ -1,0 +1,1 @@
+## CoffeeCat API - Applet Class
