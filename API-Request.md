@@ -5,7 +5,7 @@ by adding additional properties.
 
 ## Properties
 #### applet
-_Type_: [Applet](API_Applet)
+_Type_: [Applet](API-Applet)
 
 This property holds a reference to the CoffeeCat applet to which this request has been routed.
 
