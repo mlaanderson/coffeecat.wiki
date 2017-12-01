@@ -1,6 +1,7 @@
 # applet_configuration
 
-Configuration data attached to [applets](API_Applet)
+Configuration data attached to [applets](API_Applet). This is an informational structure
+only, changes to the server configuration are done in the [server.json](Examples_Configurations) file.
 
 ## Properties
 #### applet
@@ -57,6 +58,10 @@ If listen is a FALSE value, then the listener was not started.
 
 #### websockets
 _Type_: boolean
-_Default_: false
 
+If this is true, a [WebSocket](Examples_WebSockets) server has been attached to the listener.
 
+#### ssl
+_Type_: boolean
+
+If this is true, the listener is SSL encrypted.

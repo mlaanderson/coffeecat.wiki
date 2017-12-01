@@ -24,3 +24,9 @@ Equivalent to ``this.app.set('view engine', engine);`` from [Express](http://exp
 _path_: The path to search for templates.
 
 Equivalent to ``this.app.set('views', root);`` from [Express](http://expressjs.com/en/4x/api.html#app.set)
+
+#### setStaticContentPath(root: string, config: express.static-options)
+_root_: The path to search for static content
+_config_: [express.static-options](http://expressjs.com/en/4x/api.html#express.static)
+
+Equivalent to ``this.app.use(express.static(root, config));``
