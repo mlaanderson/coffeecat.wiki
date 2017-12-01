@@ -20,10 +20,30 @@ This property holds a reference to the instance of the Express application that 
 #### baseUrl
 _Type_: string
 
-[Express API](http://expressjs.com/en/4x/api.html#req.body)
+[Express API](http://expressjs.com/en/4x/api.html#req.baseUrl)
 
 The URL path on which the applet is mounted. Unlike [Applet.configuration.applet.path](API_Applet_Configuration#path) which can contain wild cards, baseURL contains the requested value.
 e.g. If Applet.configuration.applet.path contains ``/gre+t``, and a request is made to ``/greet/hello.html``
 request.applet.configuration.applet.path will contain ``/gre+t``, while baseURL will contain
 ``/greet``.
 
+#### body
+_Type_: Object<string,string>
+
+[Express API](http://expressjs.com/en/4x/api.html#req.body)
+
+Contains key-value pairs of data submitted in the request body. By default, it is undefined, and is populated when you use body-parsing middleware.
+
+#### cookies
+_Type_: Object<string,string>
+
+[Express API](http://expressjs.com/en/4x/api.html#req.cookies)
+
+When using cookie-parser middleware, this property is an object that contains cookies sent by the request. If the request contains no cookies, it defaults to {}.
+
+#### fresh
+_Type_: boolean
+
+[Express API](http://expressjs.com/en/4x/api.html#req.fresh)
+
+Indicates if whether the request is "fresh".
