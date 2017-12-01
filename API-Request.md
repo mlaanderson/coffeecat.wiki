@@ -47,3 +47,47 @@ _Type_: boolean
 [Express API](http://expressjs.com/en/4x/api.html#req.fresh)
 
 Indicates if whether the request is "fresh".
+
+#### hostname
+_Type_: string
+
+[Express API](http://expressjs.com/en/4x/api.html#req.hostname)
+
+Contains the hostname derived from the ``Host`` HTTP header.
+
+#### ip
+_Type_: string
+
+[Express API](http://expressjs.com/en/4x/api.html#req.ip)
+
+Contains the remote IP address of the request.
+
+#### ips
+_Type_: Array<string>
+
+[Express API](http://expressjs.com/en/4x/api.html#req.ips)
+
+Contains an array of IP addresses specified in the ``X-Forwarded-For`` request header, or an empty array.
+
+#### method
+_Type_: string
+
+[Express API](http://expressjs.com/en/4x/api.html#req.method)
+
+Contains a string corresponding to the HTTP method of the request.
+
+#### originalUrl
+_Type_: string
+
+[Express API](http://expressjs.com/en/4x/api.html#req.originalUrl)
+
+Contains the original request URL. This allows you to rewrite [req.url](#url) for internal routing.
+
+#### params
+_Type_: Object<string,string>
+
+_Default_: {}
+
+[Express API](http://expressjs.com/en/4x/api.html#req.params)
+
+This property is an object containing properties mapped to the named route “[parameters](http://expressjs.com/en/guide/routing.html#route-parameters)”.
