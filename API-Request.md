@@ -90,4 +90,35 @@ _Default_: {}
 
 [Express API](http://expressjs.com/en/4x/api.html#req.params)
 
-This property is an object containing properties mapped to the named route “[parameters](http://expressjs.com/en/guide/routing.html#route-parameters)”.
+This property is an object containing properties mapped to the named route "[parameters](http://expressjs.com/en/guide/routing.html#route-parameters)".
+
+Route parameters are especially helpful in generating "friendly" URLs. If a route is configured as follows:
+````
+router.get('/users/:userid', (req, res, next) => {
+    ...
+});
+````
+Then a request to ``/users/4532`` will be populate the parameters object with ``{ "userid": "4532" }``. This format is cleaner for your users than ``/users?userid=4532``
+
+#### path
+_Type_: string
+
+[Express API](http://expressjs.com/en/4x/api.html#req.path)
+
+Contains the path part of the request URL.
+
+#### protocol
+_Type_: string
+
+[Express API](http://expressjs.com/en/4x/api.html#req.protocol)
+
+Contains the request protocol string.
+
+#### query
+_Type_: Object<string,string>
+
+_Default_: {}
+
+[Express API](http://expressjs.com/en/4x/api.html#req.query)
+
+This property is an object containing a property for each query string parameter in the route. If there is no query string, it is the empty object, {}.
