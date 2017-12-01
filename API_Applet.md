@@ -1,1 +1,26 @@
 ## CoffeeCat API - Applet Class
+
+An applet class extends the [coffeecat-applet](https://github.com/mlaanderson/coffeecat-applet) class. The coffeecat-applet class modifies the [request object](API_Request).
+
+## Properties
+#### app
+_Type_: [Express.Application](http://expressjs.com/en/4x/api.html#app)
+
+Returns the express application for the container. This is used by the server to associate the
+application with the path.
+
+#### configuration
+_Type_: [applet_configuration](API_Applet_Configuration)
+
+Returns the configuration for this applet.
+
+## Methods
+#### setViewEngine(engine: string): void
+_engine_: The module name for the template engine to use.
+
+Equivalent to ``this.app.set('view engine', engine);`` from [Express](http://expressjs.com/en/4x/api.html#app.set)
+
+#### setViewPath(root: string): void
+_path_: The path to search for templates.
+
+Equivalent to ``this.app.set('views', root);`` from [Express](http://expressjs.com/en/4x/api.html#app.set)
