@@ -1,15 +1,21 @@
 # Applets
 An applet is an [Express](http://expressjs.com/) app that is mounted at a specific location on the server.
 
+## Setup
+Applets inherit from the coffeecat-applet class. Install the base applet with npm:
+
+``npm install -s git+https://github.com/mlaanderson/coffeecat-applet.git``
+
 ## Static Page App
 A basic applet can just serve static pages:
 ````
 const path = require('path');
+const Applet = require('coffeecat-applet');
 var express = require('express');
 
-class Applet {
+class MyApplet extends Applet {
     constructor(config) {
-        this.app = express();
+        super(config);
 
         process.nextTick((() => {
             this.app.use(express.static(path.join(__dirname, 'public')));
@@ -17,17 +23,17 @@ class Applet {
     }
 }
 
-module.exports = Applet;
+module.exports = MyApplet;
 ````
 
 ## Simple App
 ````
 const path = require('path');
-const Applet = require('../../lib/applet.js');
+const Applet = require('coffeecat-applet');
 
 var express = require('express');
 
-class RootApplet extends Applet {
+class MyApplet extends Applet {
     constructor(config, webSocketServer) {
         super(config, webSocketServer);
 
@@ -65,5 +71,5 @@ class RootApplet extends Applet {
     }
 }
 
-module.exports = Applet;
+module.exports = MyApplet;
 ````
