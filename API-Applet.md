@@ -1,6 +1,6 @@
 ## CoffeeCat API - Applet Class
 
-An applet class extends the [coffeecat-applet](https://github.com/mlaanderson/coffeecat-applet) class. The coffeecat-applet class modifies the [request object](API_Request).
+An applet class extends the [coffeecat-applet](https://github.com/mlaanderson/coffeecat-applet) class. The coffeecat-applet class modifies the [request object](API-Request).
 
 ## Properties
 #### app
@@ -10,7 +10,7 @@ Returns the express application for the container. This is used by the server to
 application with the path.
 
 #### configuration
-_Type_: [applet_configuration](API_Applet_Configuration)
+_Type_: [applet_configuration](API-Applet-Configuration)
 
 Returns the configuration for this applet.
 
