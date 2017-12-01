@@ -3,8 +3,8 @@ Configuration is done in a JSON file. The default configuration file location is
 can be used by using the -c flag on the command line. An applet is defined by it's container (web path) and it's path (file system path).
 Currently, only HTTP, HTTP/2, and HTTPS protocols, with or without WebSockets, are supported.
 
-* [Basic Configuration](#)
-* [IPv6 Configuration](#IPv6)
+* [Basic Configuration](#basic-http-and-https-configuration)
+* [IPv6 Configuration](#ipv6)
 
 ## Basic HTTP and HTTPS Configuration
 
